@@ -1,0 +1,6 @@
+{
+  "name": "SENPAI.TECHNOLOGY",
+  "description": "Premium native Android AI assistant inspired by Kiyotaka Ayanokoji",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
